@@ -120,7 +120,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -162,4 +161,5 @@ cython_debug/
 testing/
 
 # Editors
-.vscode/settings.json
+config.bat
+node_modules
